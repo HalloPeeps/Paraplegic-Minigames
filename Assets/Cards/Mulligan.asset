@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eccb94967755e04f8906c5dfd15922a, type: 3}
+  m_Name: Mulligan
+  m_EditorClassIdentifier: 
+  kind: 4
+  displayName: Mulligan
+  description: Return your entire hand back into the deck, then draw 3 cards. Must
+    have 2 or more cards in hand.
+  faceFrames:
+  - {fileID: -87260516, guid: 0d5b3e05edc4f8446a5b7ccfddbf51f5, type: 3}
+  - {fileID: 1803085929, guid: 0d5b3e05edc4f8446a5b7ccfddbf51f5, type: 3}
+  - {fileID: -1467319250, guid: 0d5b3e05edc4f8446a5b7ccfddbf51f5, type: 3}
+  - {fileID: 1079161895, guid: 0d5b3e05edc4f8446a5b7ccfddbf51f5, type: 3}
+  - {fileID: 1530321365, guid: 0d5b3e05edc4f8446a5b7ccfddbf51f5, type: 3}
+  - {fileID: 64767284, guid: 0d5b3e05edc4f8446a5b7ccfddbf51f5, type: 3}
+  copiesInDeck: 2
+  effectPrefab: {fileID: 0}

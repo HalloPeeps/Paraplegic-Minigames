@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b999bee00353a94481f05764b5aaa20, type: 3}
+  m_Name: Placeholder
+  m_EditorClassIdentifier: 
+  displayName: New Minigame
+  rules: 
+  howToPlay: 
+  howToWin: 
+  panelPrefab: {fileID: 6724267200682774482, guid: 2564f4aeb5eea3b4a95e50a8404bd867, type: 3}

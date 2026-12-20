@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eccb94967755e04f8906c5dfd15922a, type: 3}
+  m_Name: Force
+  m_EditorClassIdentifier: 
+  kind: 2
+  displayName: Force
+  description: Force your opponent to use a placed {Restriction} card on themselves.
+  faceFrames:
+  - {fileID: 1200110719, guid: eb89275f18bec3b4d9ccf724ec45d55b, type: 3}
+  - {fileID: 1753212179, guid: eb89275f18bec3b4d9ccf724ec45d55b, type: 3}
+  - {fileID: 1535309755, guid: eb89275f18bec3b4d9ccf724ec45d55b, type: 3}
+  - {fileID: 1594302225, guid: eb89275f18bec3b4d9ccf724ec45d55b, type: 3}
+  - {fileID: 768421211, guid: eb89275f18bec3b4d9ccf724ec45d55b, type: 3}
+  - {fileID: -615618447, guid: eb89275f18bec3b4d9ccf724ec45d55b, type: 3}
+  copiesInDeck: 2
+  effectPrefab: {fileID: 0}

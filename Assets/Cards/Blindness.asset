@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eccb94967755e04f8906c5dfd15922a, type: 3}
+  m_Name: Blindness
+  m_EditorClassIdentifier: 
+  kind: 10
+  displayName: Blindness
+  description: This player will not be able to see anything but their mouse during
+    the minigame.
+  faceFrames:
+  - {fileID: 386672789, guid: 55fe9c8c708cca748b685ab0f81ed912, type: 3}
+  - {fileID: 930808927, guid: 55fe9c8c708cca748b685ab0f81ed912, type: 3}
+  - {fileID: 1871439158, guid: 55fe9c8c708cca748b685ab0f81ed912, type: 3}
+  - {fileID: 589091083, guid: 55fe9c8c708cca748b685ab0f81ed912, type: 3}
+  - {fileID: -1990664353, guid: 55fe9c8c708cca748b685ab0f81ed912, type: 3}
+  - {fileID: -859509275, guid: 55fe9c8c708cca748b685ab0f81ed912, type: 3}
+  copiesInDeck: 2
+  effectPrefab: {fileID: 0}

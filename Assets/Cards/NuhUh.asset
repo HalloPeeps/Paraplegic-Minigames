@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eccb94967755e04f8906c5dfd15922a, type: 3}
+  m_Name: NuhUh
+  m_EditorClassIdentifier: 
+  kind: 6
+  displayName: Nuh Uh
+  description: Prevent the use of 1 {Strategic} card.
+  faceFrames:
+  - {fileID: -807266894, guid: ab6f9d118dee2e64ea39f6cc3f3dd479, type: 3}
+  - {fileID: -1467137332, guid: ab6f9d118dee2e64ea39f6cc3f3dd479, type: 3}
+  - {fileID: -1734755656, guid: ab6f9d118dee2e64ea39f6cc3f3dd479, type: 3}
+  - {fileID: 285666581, guid: ab6f9d118dee2e64ea39f6cc3f3dd479, type: 3}
+  - {fileID: 891989412, guid: ab6f9d118dee2e64ea39f6cc3f3dd479, type: 3}
+  - {fileID: 871201210, guid: ab6f9d118dee2e64ea39f6cc3f3dd479, type: 3}
+  copiesInDeck: 2
+  effectPrefab: {fileID: 0}

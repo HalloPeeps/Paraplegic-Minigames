@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eccb94967755e04f8906c5dfd15922a, type: 3}
+  m_Name: Scissorhands
+  m_EditorClassIdentifier: 
+  kind: 14
+  displayName: Scissorhands
+  description: The mouse will move with extremely high sensitivity during the minigame.
+  faceFrames:
+  - {fileID: 1552186796, guid: ab1a836504d037f499c0d40870d0245d, type: 3}
+  - {fileID: 422056806, guid: ab1a836504d037f499c0d40870d0245d, type: 3}
+  - {fileID: 1577251884, guid: ab1a836504d037f499c0d40870d0245d, type: 3}
+  - {fileID: -471834221, guid: ab1a836504d037f499c0d40870d0245d, type: 3}
+  - {fileID: 511967641, guid: ab1a836504d037f499c0d40870d0245d, type: 3}
+  - {fileID: -884325388, guid: ab1a836504d037f499c0d40870d0245d, type: 3}
+  copiesInDeck: 2
+  effectPrefab: {fileID: 0}

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b999bee00353a94481f05764b5aaa20, type: 3}
+  m_Name: Trace
+  m_EditorClassIdentifier: 
+  displayName: New Minigame
+  rules: You will have 50 seconds to draw as accurately as possible, drawing outside
+    of the line will count as inaccuracy.
+  howToPlay: A horse will appear on screen, click and hold to draw over the horse
+    and trace as much as you can.
+  howToWin: Stay on the line as close as possible and draw the most over the horse
+  panelPrefab: {fileID: 1890185533987279542, guid: 9c601191b6c4c1b43b67914eabe6c22e, type: 3}

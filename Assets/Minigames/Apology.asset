@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b999bee00353a94481f05764b5aaa20, type: 3}
+  m_Name: Apology
+  m_EditorClassIdentifier: 
+  displayName: Apology Minigame!
+  rules: You will watch a 15 second video at 3x speed. Recite as much as you can
+    remember.
+  howToPlay: Once the video ends, use your keyboard and type out what the apology
+    said.
+  howToWin: Get more words correct than your opponent to win!
+  panelPrefab: {fileID: 3672604976132681942, guid: aee1fe7e7412b4041837b3e6c322a407, type: 3}

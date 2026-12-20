@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eccb94967755e04f8906c5dfd15922a, type: 3}
+  m_Name: Curse
+  m_EditorClassIdentifier: 
+  kind: 5
+  displayName: Curse
+  description: Force a {Restriction} card of choice on yourself, then make the other
+    person use the next {Restriction} card they draw on themselves.  This card overrides
+    the 2 {Restriction} card limit.
+  faceFrames:
+  - {fileID: 1946866183, guid: 940b59b9bdbd1ea4ca8f9d393eb25f15, type: 3}
+  - {fileID: 314860393, guid: 940b59b9bdbd1ea4ca8f9d393eb25f15, type: 3}
+  - {fileID: 1335127845, guid: 940b59b9bdbd1ea4ca8f9d393eb25f15, type: 3}
+  - {fileID: 1548026537, guid: 940b59b9bdbd1ea4ca8f9d393eb25f15, type: 3}
+  - {fileID: 1339901850, guid: 940b59b9bdbd1ea4ca8f9d393eb25f15, type: 3}
+  - {fileID: -732291287, guid: 940b59b9bdbd1ea4ca8f9d393eb25f15, type: 3}
+  copiesInDeck: 2
+  effectPrefab: {fileID: 0}
