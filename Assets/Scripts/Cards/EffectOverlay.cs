@@ -2,10 +2,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 
-/// <summary>
-/// The full-screen layers that effects draw on: a black cover (Blindness) and a flash picture that fades
-/// away (Schizophrenia). Both live on a canvas that draws above everything, with the lives display above them.
-/// </summary>
+
 public class EffectOverlay : MonoBehaviour
 {
     public static EffectOverlay Instance { get; private set; }
@@ -22,7 +19,6 @@ public class EffectOverlay : MonoBehaviour
         if (flash != null) flash.gameObject.SetActive(false);
     }
 
-    /// <summary>Used by EffectSystem, which builds the images itself.</summary>
     public void Setup(Image blackoutImage, Image flashImage)
     {
         blackout = blackoutImage;
@@ -36,7 +32,6 @@ public class EffectOverlay : MonoBehaviour
         if (blackout != null) blackout.gameObject.SetActive(on);
     }
 
-    /// <summary>Shows a picture over the whole screen, then fades it out. A null sprite flashes plain white.</summary>
     public void Flash(Sprite sprite, float fadeSeconds)
     {
         if (flash == null) return;
